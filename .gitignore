@@ -1,0 +1,54 @@
+# Environment and credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Financial data
+data/
+*.duckdb
+*.duckdb.wal
+
+# Conversation databases
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.sqlite-wal
+*.sqlite-shm
+
+# Documentation
+docs/
+
+# Generated reports and verification artifacts
+outputs/
+
+
+# Dependency caches
+uv-cache/
+.uv-cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
